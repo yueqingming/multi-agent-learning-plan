@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local config and secrets
+.env
+*.env
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime outputs
+outputs/
+
+# Local knowledge materials: may contain private or copyrighted content
+knowledge_base/pending/*
+!knowledge_base/pending/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
